@@ -1,0 +1,33 @@
+{
+ "n": 6055,
+ "name": "Cleaning & Collection Curator",
+ "function": "Organizer of a street cleanup effort",
+ "palette": "#fb7185",
+ "layout": "mosaic",
+ "port": 60550,
+ "defaults": [
+  36.0,
+  9.0,
+  3.0,
+  6.0
+ ],
+ "result": [
+  27,
+  4.5,
+  27.0,
+  25.0
+ ],
+ "inputs": [
+  "Street stretches to clean",
+  "Already cleaned",
+  "Stretches per cleanup day",
+  "Cleanup days planned"
+ ],
+ "outputs": [
+  "Stretches still to clean",
+  "Needed per cleanup day",
+  "Projected cleaned",
+  "Cleanup progress (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"40\" cy=\"36\" r=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"5\"/><circle cx=\"82\" cy=\"36\" r=\"10\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"5\"/><path d=\"M24 96 v-18 a16 16 0 0 1 32 0 v18 M66 96 v-18 a16 16 0 0 1 32 0 v18\" fill=\"none\" stroke=\"#fb7185\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M52 62 l16 22 M68 62 L52 84\" stroke=\"#fb7185\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
